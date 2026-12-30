@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "leviss.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameRendererMixin", "CameraMixin", "EntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
